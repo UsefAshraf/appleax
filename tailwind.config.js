@@ -1,0 +1,19 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/**/*.{html,ts}",
+    "./node_modules/flowbite/**/*.js" // Flowbite components
+  ],
+  theme: {
+    extend: {
+      container:{
+        center: true,
+        
+      }
+    },
+  },
+  plugins: [
+    require('flowbite/plugin'),
+  ],
+  darkMode: 'class', // Enable dark mode support
+}

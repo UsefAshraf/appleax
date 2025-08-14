@@ -1,0 +1,35 @@
+<nav class="relative p-2 bg-gray-100 shadow ">
+  <div class="flex px-8 py-4 mx-auto items-center justify-between">
+
+    <!-- Logo -->
+    <div>
+      <img src="/asset 0.png" alt="logo" class="h-8 w-auto">
+    </div>
+
+    <!-- Nav Links -->
+    <div>
+      <ul class="flex space-x-8">
+        <li routerLink="" class="text-gray-700 cursor-pointer dark:text-gray-300 hover:text-blue-500 dark:hover:text-green-600 font-bold transition-colors">
+          Home
+        </li>
+        <li routerLink="about" class="text-gray-700 cursor-pointer dark:text-gray-300 hover:text-blue-500 dark:hover:text-green-600  transition-colors">
+          About
+        </li>
+        <li routerLink="contact" class="text-gray-700 cursor-pointer dark:text-gray-300 hover:text-blue-500 dark:hover:text-green-600  transition-colors">
+          Contact
+        </li>
+      </ul>
+    </div>
+
+
+    <!-- Dark Mode Button /px-4 py-2 text-sm font-semibold border rounded-md border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all/ -->
+    <div>
+      <button
+        (click)="toggleDarkMode()"
+        class="px-4 py-2 text-sm font-semibold border rounded-md border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all">
+        {{modeLabel}}
+      </button>
+    </div>
+
+  </div>
+</nav>
